@@ -37,10 +37,10 @@
 		"dotenv-cli": "catalog:",
 		"oxfmt": "catalog:",
 		"oxlint": "catalog:",
-		"oxlint-tsgolint": "^7.0.2001",
+		"oxlint-tsgolint": "^7.0.2009",
 		"trigger.dev": "catalog:",
 		"tsx": "catalog:",
-		"turbo": "^2.10.8",
+		"turbo": "^2.11.13",
 		"typescript": "catalog:"
 	},
 	"engines": {
