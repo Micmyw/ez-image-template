@@ -40,10 +40,10 @@
 		"zod": "catalog:"
 	},
 	"devDependencies": {
-		"@content-collections/cli": "^0.1.9",
-		"@content-collections/core": "^0.15.2",
+		"@content-collections/cli": "^0.1.10",
+		"@content-collections/core": "^0.15.5",
 		"@content-collections/mdx": "^0.2.2",
-		"@content-collections/next": "^0.2.11",
+		"@content-collections/next": "^0.2.12",
 		"@playwright/test": "catalog:",
 		"@repo/tailwind-config": "workspace:*",
 		"@repo/tsconfig": "workspace:*",
